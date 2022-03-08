@@ -20,4 +20,26 @@ Plugin Support is offered by our framework known as EXPLORE. Developing plugins 
 - Hashing / Encryption Methods
 - Installing Plugins
 ### 2. Understanding all Options of Hashes & Encryption Methods
+- Hashing Lowercase Methods
+- Color Themes
+- Translations
+### 3. Installing Plugins
+- Disabling / Enabling Plugins
+- Plugin Specific Options
+- Plugin Security
+### 4. Developing Plugins (C#)
+- Enviorment Setup
+- Basic Methods
+- Events
+- Building
+- Security
+### 5. Developing Plugins (Python)
+- Enviorment Setup
+- Methods
+- Events
+- Building
+### 6. Devloping Plugins (FSL)
+- Language Structure
+- Events
+- Security
 
